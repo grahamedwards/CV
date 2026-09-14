@@ -1,5 +1,8 @@
-# CV
-Graham Harper Edwards' academic Curriculum Vitae. 
+# Graham Harper Edwards' academic curriculum vitae. 
+
+[Read Graham's CV](Edwards-CV.pdf).
+
+---
 
 If you like the look, you are very welcome to fork/download and adapt for your own use!
 
